@@ -201,6 +201,4 @@ ELIMINAR CASO DE USO
 
 CONSULTAR ACTORES
 
-<a href="http://s284.photobucket.com/user/MinervaInformatica/media/ConsultarActores_zps9elfkmlv.png.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/ConsultarActores_zps9elfkmlv.png" border="0" alt=" photo ConsultarActores_zps9elfkmlv.png"/></a>
-
-
+<a href="http://s284.photobucket.com/user/MinervaInformatica/media/ConsultarActoresR_zpsxloenshw.jpg.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/ConsultarActoresR_zpsxloenshw.jpg" border="0" alt=" photo ConsultarActoresR_zpsxloenshw.jpg"/></a>
