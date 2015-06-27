@@ -11,8 +11,8 @@ DIAGRAMAS DE SECUENCIAS
 
 
 AGREGAR ACTOR
-[URL=http://s284.photobucket.com/user/MinervaInformatica/media/Agregar%20Actor_zpsv7r8v8cs.png.html][IMG]http://i284.photobucket.com/albums/ll8/MinervaInformatica/Agregar%20Actor_zpsv7r8v8cs.png[/IMG][/URL]
-
+ 
+<a href="http://s284.photobucket.com/user/MinervaInformatica/media/Agregar%20Actor_zpsv7r8v8cs.png.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/Agregar%20Actor_zpsv7r8v8cs.png" border="0" alt=" photo Agregar Actor_zpsv7r8v8cs.png"/></a>
 
 
 
