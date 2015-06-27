@@ -197,3 +197,10 @@ ELIMINAR CASO DE USO
 
 
 <a href="http://s284.photobucket.com/user/MinervaInformatica/media/Diagramas%20de%20Secuencia%20Eliminar%20Caso%20de%20Uso_zpsh0ip9rqo.png.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/Diagramas%20de%20Secuencia%20Eliminar%20Caso%20de%20Uso_zpsh0ip9rqo.png" border="0" alt=" photo Diagramas de Secuencia Eliminar Caso de Uso_zpsh0ip9rqo.png"/></a>
+
+
+CONSULTAR ACTORES
+
+<a href="http://s284.photobucket.com/user/MinervaInformatica/media/ConsultarActores_zps9elfkmlv.png.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/ConsultarActores_zps9elfkmlv.png" border="0" alt=" photo ConsultarActores_zps9elfkmlv.png"/></a>
+
+
