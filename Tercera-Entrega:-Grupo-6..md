@@ -17,7 +17,10 @@ AGREGAR ACTOR
 
 
 
+ELIMINAR ACTOR
 
+
+<a href="http://s284.photobucket.com/user/MinervaInformatica/media/Diagramas%20de%20Secuencia%20Eliminar%20Actor_zpszdi2flvd.png.html" target="_blank"><img src="http://i284.photobucket.com/albums/ll8/MinervaInformatica/Diagramas%20de%20Secuencia%20Eliminar%20Actor_zpszdi2flvd.png" border="0" alt=" photo Diagramas de Secuencia Eliminar Actor_zpszdi2flvd.png"/></a>
 
 
 
